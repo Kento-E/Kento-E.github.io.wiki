@@ -18,4 +18,4 @@
 　（データサイエンティスト職採用あり）
 - [JustSystems](https://www.justsystems.com/jp/employ/career/guideline.html)
 （NLPエンジニア）
--[リクルートテクノロジーズ](https://recruit-tech.co.jp/recruitment/)（30歳未満なら就業経験者も応募可）
+- [リクルートテクノロジーズ](https://recruit-tech.co.jp/recruitment/)（30歳未満なら就業経験者も応募可）
