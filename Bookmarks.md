@@ -12,3 +12,10 @@
 - [Photoshopのバッチでファイルを一括で処理する方法【初心者向け】](https://techacademy.jp/magazine/2048)
 - [Photoshopで一括処理！写真のExif情報を一気に削除する方法](https://digitalfan.jp/95630)
 - [拡張子「WebP（ウェッピー）」のファイルをJPEGやPNGなどに変換する方法](https://love-guava.com/webp-jpeg-png/#Chrome)
+
+# Recruits
+- [バリューコマース株式会社](https://www.valuecommerce.co.jp/)
+　（データサイエンティスト職採用あり）
+- [JustSystems](https://www.justsystems.com/jp/employ/career/guideline.html)
+（NLPエンジニア）
+-[リクルートテクノロジーズ](https://recruit-tech.co.jp/recruitment/)（30歳未満なら就業経験者も応募可）
