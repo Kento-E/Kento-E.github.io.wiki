@@ -25,6 +25,9 @@
 - [Super Highlight Search](https://chrome.google.com/webstore/detail/super-highlight-search/mnnlboenenpikhopbchpjikllhibfocl?hl=ja)
 - [テキストエンコーディング](https://chrome.google.com/webstore/detail/set-character-encoding/bpojelgakakmcfmjfilgdlmhefphglae)
 
+# Google Spreadsheet Add-On
+- 文字変換くん
+
 # Installed Fonts
 - font awsome
 - A-OTF UD新丸ゴ Pr6N(Adobe CCから)
