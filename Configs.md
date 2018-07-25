@@ -15,7 +15,7 @@
 - [Bookolio](https://chrome.google.com/webstore/detail/bookolio/lbgmbgopjppdjfopndcniomnhpodajba?utm_source=chrome-ntp-icon)
 - [Checker Plus for Gmail](https://chrome.google.com/webstore/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj?utm_source=chrome-ntp-icon)
 - [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
-  - Ctrl + Shift + i
+  - Ctrl + Shift + I
 - [Right inbox for Gmail](https://chrome.google.com/webstore/detail/right-inbox-for-gmail/mflnemhkomgploogccdmcloekbloobgb?utm_source=chrome-ntp-icon)
 - [Safety for Gmail](https://chrome.google.com/webstore/detail/safety-for-gmail/pjbnfpohnepfohjeklbpeekacpellded?utm_source=chrome-ntp-icon)
 - [Search and Replace](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
@@ -29,6 +29,8 @@
 - [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc/)
 - [Super Highlight Search](https://chrome.google.com/webstore/detail/super-highlight-search/mnnlboenenpikhopbchpjikllhibfocl?hl=ja)
   - Ctrl + Shift + F
+- [Validity](https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif)
+  - Alt + V
 - [テキストエンコーディング](https://chrome.google.com/webstore/detail/set-character-encoding/bpojelgakakmcfmjfilgdlmhefphglae)
 
 # Google Spreadsheet Add-On
