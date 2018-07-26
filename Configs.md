@@ -29,6 +29,7 @@
 - [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc/)
 - [Super Highlight Search](https://chrome.google.com/webstore/detail/super-highlight-search/mnnlboenenpikhopbchpjikllhibfocl?hl=ja)
   - Ctrl + Shift + F
+- [Tab Number](https://chrome.google.com/webstore/detail/tab-number/fijaenjgknobfdombbdchngpamggajpm)
 - [Validity](https://chrome.google.com/webstore/detail/validity/bbicmjjbohdfglopkidebfccilipgeif)
   - Alt + V
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
