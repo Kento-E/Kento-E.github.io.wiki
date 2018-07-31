@@ -1,3 +1,8 @@
+# 正規表現 Regular Expression
+|title|expression|
+|---|-----|
+|URL|https?://[\w/:%#\$&\?\(\)~\.=\+\-]+|
+
 # ssh鍵の生成方法
 
 TeraTermの[設定]>[ssh鍵生成]>[鍵の種類]はRSA>[生成]>[公開鍵の保存]&[秘密鍵の保存]
