@@ -2,6 +2,7 @@
 - [AutoHotkey](https://autohotkey.com/)
 - [Clink](https://mridgers.github.io/clink/)
 - [Dual Monitor Taskbar](https://sourceforge.net/projects/dualmonitortb/)
+- [DvolakJ](https://www.vector.co.jp/soft/winnt/util/se513020.html)
 - [Launchy](http://www.launchy.net/download.php)
 - [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/)
   - .tgzを解凍関連ファイルに登録。
