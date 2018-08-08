@@ -2,6 +2,7 @@
 |title|expression|
 |---|-----|
 |URL|https?://[\w/:%#\$&\?\(\)~\.=\+\-]+|
+|Blank Return|^[\r\n]+|
 
 # ssh鍵の生成方法
 
