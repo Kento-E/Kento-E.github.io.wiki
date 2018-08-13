@@ -3,6 +3,7 @@
 |---|-----|
 |URL|https?://[\w/:%#\$&\?\(\)~\.=\+\-]+|
 |Blank Return|^[\r\n]+|
+|Only tab rows|^[\t]+[\n]|
 
 # ssh鍵の生成方法
 
