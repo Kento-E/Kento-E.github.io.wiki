@@ -11,6 +11,7 @@
 - [Google日本語入力](https://www.google.co.jp/ime/)
   - [Google日本語入力で英数字記号をデフォルトで半角化](https://anote.work/2966)
 - [Chocolatey](https://chocolatey.org/)
+- [W10Wheel](https://freesoft-100.com/review/w10wheel.html)
 
 # Chrome Extensions
 - [Bookolio](https://chrome.google.com/webstore/detail/bookolio/lbgmbgopjppdjfopndcniomnhpodajba?utm_source=chrome-ntp-icon)
