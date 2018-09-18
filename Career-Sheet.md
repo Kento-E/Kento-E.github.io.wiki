@@ -16,7 +16,7 @@
 - JavaScript / jQuery / Google Apps Script
 - PHP / Smarty
 - Google Analytics
-  - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (May 2017)
+  - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept 2018)
 
 - Japanese (Native)
 - English
