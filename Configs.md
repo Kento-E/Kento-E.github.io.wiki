@@ -55,3 +55,13 @@
 - [かんじゅくゴシック](https://www.flopdesign.com/freefont/kanjyukugothic-freefont.html)
 - [ファミコン風フォント](http://itouhiro.hatenablog.com/entry/20130602/font)
 - [よもぎフォント](http://www.asterism-m.com/font/yomogifont/)
+
+# Start Ups (Shortcuts)
+- AutoHotkey.ahk
+- chrome.exe
+- Clibor
+- clover.exe
+- Code.exe
+- DvorakJ.exe
+- koala.exe
+- Launchy
