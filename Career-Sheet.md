@@ -16,11 +16,11 @@
 - JavaScript / jQuery / Google Apps Script
 - PHP / Smarty
 - Google Analytics
-  - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept 2018)
+  - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
 
 - Japanese (Native)
 - English
-  - TOEIC score 680 (Dec. 2015)
+  - TOEIC score 755 (Sept. 2018)
   - [EIKEN Grade 2](http://www.eiken.or.jp/eiken/) (July 2011)
 
 ### Other Certifications
