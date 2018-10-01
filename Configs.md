@@ -45,6 +45,7 @@
 - A-OTF UD新丸ゴ Pr6N(Adobe CCから)
 - [noto hinted](https://www.google.com/get/noto/)
 - [うつくし明朝体](https://www.flopdesign.com/freefont/utsukushi-mincho-font.html)
+- [こども丸ゴシック](https://typingart.net/?p=40)
 - [Rounded M+](http://jikasei.me/font/rounded-mplus/about.html#zip__13)
 - [Amatic SC Bold](https://ja.fonts2u.com/amatic-sc-bold.%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88)
 - [Caveat Regular](https://jp.ffonts.net/Caveat.font)
