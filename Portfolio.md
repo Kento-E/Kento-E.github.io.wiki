@@ -1,18 +1,20 @@
 # Site Constructions
-- [杵築市ブランドサイト](https://www.city.kitsuki.lg.jp/brand/)
-- [ニッポン移住・交流ナビ JOIN](https://www.iju-join.jp/)
-- 羽咋市特設サイト
-	- [市民活動支援センター](https://www.city.hakui.lg.jp/shien/)
-	- [新聞記事掲載サイト](https://www.city.hakui.lg.jp/hakui_newspaper/)
-	- [市議会中継サイト](https://www.city.hakui.lg.jp/gikai_live/)
-	- [千里浜再生プロジェクトサイト](https://www.city.hakui.lg.jp/chirihama/)
-	- [動画掲載サイト](https://www.city.hakui.lg.jp/movie_hakui/)
-- [長井市移住定住サイト](https://www.city.nagai.yamagata.jp/furusato/)
-- [真岡市シティープロモーションサイト](https://www.city.moka.lg.jp/citypromotion/)
-- [西宮市大学交流センターサイト](https://collegetown-nishinomiya.jp/)
-- [御前崎市ゲートページ](https://www.city.omaezaki.shizuoka.jp/)
-- [滑川市観光サイト](https://www.city.namerikawa.toyama.jp/travel_namerikawa/)
-- [加須市サイト](https://www.city.kazo.lg.jp)
-	- [加須市シティープロモーションサイト](https://www.city.kazo.lg.jp/kazokuru/)
-- [明石市子育てサイト](https://city-akashi-kosodate.jp/)
-- [茨木市「市長が聴く」トップページ](http://www.city.ibaraki.osaka.jp/shisei/heya/)
+|Name|Release|
+|-|-|
+|[群馬県明和町サイト](https://www.town.meiwa.gunma.jp/)|2018/10/01|
+|[杵築市ブランドサイト](https://www.city.kitsuki.lg.jp/brand/)|2018/07/31|
+|[ニッポン移住・交流ナビ JOIN](https://www.iju-join.jp/)|2018/07/29|
+|[羽咋市市民活動支援センター](https://www.city.hakui.lg.jp/shien/)|2018/03/30|
+|[羽咋市新聞記事掲載サイト](https://www.city.hakui.lg.jp/hakui_newspaper/)|2018/03/30|
+|[羽咋市市議会中継サイト](https://www.city.hakui.lg.jp/gikai_live/)|2018/03/30|
+|[羽咋市千里浜再生プロジェクトサイト](https://www.city.hakui.lg.jp/chirihama/)|2018/03/30|
+|[羽咋市動画掲載サイト](https://www.city.hakui.lg.jp/movie_hakui/)|2018/03/30|
+|[長井市移住定住サイト](https://www.city.nagai.yamagata.jp/furusato/)|2018/03/27|
+|[真岡市シティープロモーションサイト](https://www.city.moka.lg.jp/citypromotion/)|2018/03/12|
+|[西宮市大学交流センターサイト](https://collegetown-nishinomiya.jp/)|2018/02/28|
+|[御前崎市ゲートページ](https://www.city.omaezaki.shizuoka.jp/)|2018/02/23|
+|[滑川市観光サイト](https://www.city.namerikawa.toyama.jp/travel_namerikawa/)|2018/02/08|
+|[加須市サイト](https://www.city.kazo.lg.jp)|2017/12/20|
+|[加須市シティープロモーションサイト](https://www.city.kazo.lg.jp/kazokuru/)|2017/12/20|
+|[明石市子育てサイト](https://city-akashi-kosodate.jp/)|2017/10/31|
+|[茨木市「市長が聴く」トップページ](http://www.city.ibaraki.osaka.jp/shisei/heya/)|2017/05/11|
