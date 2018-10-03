@@ -66,3 +66,4 @@
 - DvorakJ.exe
 - koala.exe
 - Launchy
+- W10Wheel
