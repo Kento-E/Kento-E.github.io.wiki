@@ -18,6 +18,7 @@
 - [Checker Plus for Gmail](https://chrome.google.com/webstore/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj?utm_source=chrome-ntp-icon)
 - [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
   - Alt + Shift + I
+- [Google検索キーボードショートカット](https://chrome.google.com/webstore/detail/google-search-results-sho/dchaandmcifgjemlhiekookpgjmkcelg?utm_source=chrome-app-launcher-info-dialog)
 - [Right inbox for Gmail](https://chrome.google.com/webstore/detail/right-inbox-for-gmail/mflnemhkomgploogccdmcloekbloobgb?utm_source=chrome-ntp-icon)
 - [Safety for Gmail](https://chrome.google.com/webstore/detail/safety-for-gmail/pjbnfpohnepfohjeklbpeekacpellded?utm_source=chrome-ntp-icon)
 - [Search and Replace](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
