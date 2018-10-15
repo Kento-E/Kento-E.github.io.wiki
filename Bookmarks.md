@@ -13,3 +13,4 @@
 - [Photoshopで一括処理！写真のExif情報を一気に削除する方法](https://digitalfan.jp/95630)
 - [拡張子「WebP（ウェッピー）」のファイルをJPEGやPNGなどに変換する方法](https://love-guava.com/webp-jpeg-png/#Chrome)
 - [SourcetreeでGitファイル差分をZip化するカスタムアクション](http://cresson.ivory.ne.jp/kuruton/git_001)
+- [【チャットワーク】タスクをgoogleカレンダーに自動連携する（Google Apps Script）](https://life89.jp/chatwork_tasks_to_google_calendar/)2018/10/15
