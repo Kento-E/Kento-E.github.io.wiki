@@ -31,6 +31,7 @@
 - Windows
 - Mac
 #### Editor
+- Vim
 - Visual Studio Code
 - Sublime Text
 #### Version Management
@@ -54,7 +55,9 @@
 - Redmine
 #### Knowledge Sharing
 - Confluence
-
+#### Others
+- AutoHotkey
+- DvorakJ
 ## Interested in
 - Data Science
 - Natural Language Processing
@@ -68,7 +71,8 @@
 - build CMS for municipalities.
   - markup & build Smarty templates.
   - implement front-end movements, functions with Sass, jQuery.
-- code Sass for PhoneGap apps.
+  - manage subcontractors.
+- code Sass for Cordova apps.
 - make a Graph toll of Google Analitics with GAS, Google Charts API.
 - translate [learning movies of computer science](https://youtu.be/g1LC-nbnr34) into Japanese.
   
