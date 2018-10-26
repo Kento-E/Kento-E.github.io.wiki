@@ -69,6 +69,7 @@
 ### Apr. 2017 - [SMARTVALUE Co., Ltd.](https://www.smartvalue.ad.jp/)
 **Front-End Engineer**
 - build CMS for municipalities.
+  - [See past projects.](https://github.com/Kento-E/Kento-E.github.io/wiki/Portfolio)
   - markup & build Smarty templates.
   - implement front-end movements, functions with Sass, jQuery.
   - manage subcontractors.
