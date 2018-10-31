@@ -5,6 +5,13 @@
 |Blank Return|^[\r\n]+|
 |Only tab rows|^[\t]+[\n]|
 
+# Cmd
+|function|cmd|
+|-|-|
+|ディレクトリのパーミッションをすべて775へ|sudo find ./ -type d -exec chmod 775 {} +|
+|ファイルのパーミッションをすべて664へ|sudo find ./ -type f -exec chmod 664 {} +|
+|Thumbs.dbを一括削除|find ./ -name Thumbs.db -exec rm {} \;|
+
 # ssh鍵の生成方法
 
 TeraTermの[設定]>[ssh鍵生成]>[鍵の種類]はRSA>[生成]>[公開鍵の保存]&[秘密鍵の保存]
