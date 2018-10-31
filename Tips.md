@@ -19,3 +19,11 @@ TeraTermの[設定]>[ssh鍵生成]>[鍵の種類]はRSA>[生成]>[公開鍵の�
 # Rename Code
 - ren *.PNG *.png
 - ren *.JPG *.jpg
+
+# [Git Commit Message Rules](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
+|メッセージ|意味|イメージ|
+|-|-|-|
+|fix|バグ修正|×→○|
+|add|新規（ファイル）機能追加|0→1|
+|update|機能修正（バグではない）|A→B|
+|remove|削除（ファイル）|1→0|
