@@ -39,7 +39,9 @@
 - [テキストエンコーディング](https://chrome.google.com/webstore/detail/set-character-encoding/bpojelgakakmcfmjfilgdlmhefphglae)
 
 # Google Spreadsheet Add-On
-- 文字変換くん
+- [Geocode Cells](https://chrome.google.com/webstore/detail/geocode-cells/pkocmaboheckpkcbnnlghnfccjjikmfc?utm_source=permalink)
+- [Remove Blank Rows (and more!)](https://chrome.google.com/webstore/detail/remove-blank-rows-and-mor/gmidogdphchbiehdmbigdbcopkpjpnio?utm_source=permalink)
+- [文字変換くん](https://chrome.google.com/webstore/detail/%E6%96%87%E5%AD%97%E5%A4%89%E6%8F%9B%E3%81%8F%E3%82%93/khkpgeedaohaganafecgklkkagofecoh?utm_source=permalink)
 
 # Installed Fonts
 - font awsome
