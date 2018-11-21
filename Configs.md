@@ -13,7 +13,9 @@
 - [Chocolatey](https://chocolatey.org/)
 - [W10Wheel](https://freesoft-100.com/review/w10wheel.html)
 
-# Chrome Extensions
+# Google Chrome
+
+## Chrome Extensions
 - [Bookolio](https://chrome.google.com/webstore/detail/bookolio/lbgmbgopjppdjfopndcniomnhpodajba?utm_source=chrome-ntp-icon)
 - [Checker Plus for Gmail](https://chrome.google.com/webstore/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj?utm_source=chrome-ntp-icon)
 - [ColorZilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp)
@@ -37,6 +39,25 @@
   - Alt + V
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
 - [テキストエンコーディング](https://chrome.google.com/webstore/detail/set-character-encoding/bpojelgakakmcfmjfilgdlmhefphglae)
+
+## Chrome Developer Tool
+
+### Preferences
+
+#### Appearance
+
+#### Sources
+
+* Show third party URL badges
+* ~~Show What's New after each update~~
+* Show whitespace characters: ~~None~~ All
+* Default indentation: ~~4 spaces~~ 2 spaces
+
+#### Elements
+
+* Show rulers
+* Disable chache (while DevTools is open)
+* Color-code resource types
 
 # Google Spreadsheet Add-On
 - [Geocode Cells](https://chrome.google.com/webstore/detail/geocode-cells/pkocmaboheckpkcbnnlghnfccjjikmfc?utm_source=permalink)
