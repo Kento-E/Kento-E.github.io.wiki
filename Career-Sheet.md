@@ -12,12 +12,13 @@
 - HTML5
   - [HTML5 Professional Certification Level.1 (Markup Professional)](https://html5exam.jp/outline/lv1_v2.html) (Sept. 2017)
   - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
-- CSS/Sass
+- CSS / Sass
 - JavaScript / jQuery / Google Apps Script
 - PHP / Smarty
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
-
+- Java
+  - Fundamental Information Technology Engineer Examination(Sept. 2018)
 - Japanese (Native)
 - English
   - TOEIC score 755 (Sept. 2018)
