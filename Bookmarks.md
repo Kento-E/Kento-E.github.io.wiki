@@ -19,3 +19,4 @@
 - [日本語Webフォントをサブセット化して軽量化する方法](https://heysho.com/webfont/)2018/12/13
 # FAQ
 - [googleMapAPiでエラー](https://teratail.com/questions/49455)
+- [Chromeで保存しているパスワードはインポート・エクスポートできる！2018年1月版](http://bashalog.c-brains.jp/18/01/10-141837.php9)2018/12/13
