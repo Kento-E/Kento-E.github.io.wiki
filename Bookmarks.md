@@ -16,5 +16,6 @@
 - [【チャットワーク】タスクをgoogleカレンダーに自動連携する（Google Apps Script）](https://life89.jp/chatwork_tasks_to_google_calendar/)2018/10/15
 - [Sass 3.3で追加された「&」の新機能と@at-rootまとめ解説](https://html5experts.jp/kosei27/3297/)
 - [Sass：連番付きid・classをゼロパディング（ゼロ埋め）で出力する方法](https://www.nxworld.net/tips/sass-zero-padding-number.html)2018/12/11
+- [日本語Webフォントをサブセット化して軽量化する方法](https://heysho.com/webfont/)2018/12/13
 # FAQ
 - [googleMapAPiでエラー](https://teratail.com/questions/49455)
