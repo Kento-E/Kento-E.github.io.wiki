@@ -12,7 +12,7 @@
 - HTML5
   - [HTML5 Professional Certification Level.1 (Markup Professional)](https://html5exam.jp/outline/lv1_v2.html) (Sept. 2017)
   - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
-- CSS / Sass
+- CSS / Sass / Bourbon
 - JavaScript / jQuery / Google Apps Script
 - PHP / Smarty
 - Google Analytics
