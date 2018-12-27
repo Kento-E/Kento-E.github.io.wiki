@@ -1,6 +1,7 @@
 # Site Constructions
 |Name|Release|
 |-|-|
+|[鹿児島県肝付町サイト](https://kimotsuki-town.jp/)|2018/12/27|
 |[群馬県明和町サイト](https://www.town.meiwa.gunma.jp/)|2018/10/01|
 |[大分県杵築市ブランドサイト](https://www.city.kitsuki.lg.jp/brand/)|2018/07/31|
 |[ニッポン移住・交流ナビ JOIN](https://www.iju-join.jp/)|2018/07/29|
