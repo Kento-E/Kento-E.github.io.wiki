@@ -18,7 +18,7 @@
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
 - Java
-  - [Fundamental Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/fe.html)(Sept. 2018)
+  - [Fundamental Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/fe.html)(Nov. 2018)
 - Japanese (Native)
 - English
   - TOEIC score 755 (Sept. 2018)
