@@ -1,3 +1,6 @@
+# Windows
+- [【Windows】マウスを振ると他のウィンドウが消える機能をオフにする](https://www.teradas.net/archives/20665/)
+
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
 - [Clink](https://mridgers.github.io/clink/)
