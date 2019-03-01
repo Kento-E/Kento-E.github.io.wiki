@@ -1,6 +1,9 @@
 # Site Constructions
 |Name|Release|
 |-|-|
+|[大阪府貝塚市サイト](https://www.city.kaizuka.lg.jp/)|2019/03/01|
+|[長崎県時津町サイト](https://www.town.togitsu.nagasaki.jp/)|2019/03/01|
+|[愛知県日進市サイト](https://www.city.nisshin.lg.jp/)|2019/02/28|
 |[鹿児島県肝付町サイト](https://kimotsuki-town.jp/)|2018/12/27|
 |[群馬県明和町サイト](https://www.town.meiwa.gunma.jp/)|2018/10/01|
 |[大分県杵築市ブランドサイト](https://www.city.kitsuki.lg.jp/brand/)|2018/07/31|
