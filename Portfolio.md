@@ -1,7 +1,7 @@
 # Site Constructions
 |Name|Release|
 |-|-|
-|[兵庫県宍粟市](https://www.city.shiso.lg.jp/)|2019/03/15|
+|[兵庫県宍粟市サイト](https://www.city.shiso.lg.jp/)|2019/03/15|
 |[大阪府貝塚市サイト](https://www.city.kaizuka.lg.jp/)|2019/03/01|
 |[長崎県時津町サイト](https://www.town.togitsu.nagasaki.jp/)|2019/03/01|
 |[愛知県日進市サイト](https://www.city.nisshin.lg.jp/)|2019/02/28|
