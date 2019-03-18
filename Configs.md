@@ -1,5 +1,6 @@
 # Windows
 - [【Windows】マウスを振ると他のウィンドウが消える機能をオフにする](https://www.teradas.net/archives/20665/)
+- `コントロール パネル\デスクトップのカスタマイズ\個人設定\ウィンドウの色とデザイン`で「透明感を有効にする」をオフに。
 
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
