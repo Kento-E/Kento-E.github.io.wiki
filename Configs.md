@@ -3,6 +3,7 @@
 ## Control Panel
 - `コントロール パネル\デスクトップのカスタマイズ\個人設定\ウィンドウの色とデザイン`で「透明感を有効にする」をオフに。
 - `コントロール パネル\すべてのコントロール パネル項目\コンピューターの簡単操作センター\コンピューターを見やすくします`で「必要のないアニメーションは無効にします」と「背景のイメージを削除します」をオンに。
+- [視覚効果の変更](https://blog.mikisoft.jp/slow-windowspc-speedup/)
 
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
