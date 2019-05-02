@@ -10,10 +10,10 @@
 ## Skill
 ### Languages
 - HTML5
-  - [HTML5 Professional Certification Level.1 (Markup Professional)](https://html5exam.jp/outline/lv1_v2.html) (Sept. 2017)
   - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
 - CSS / Sass / Bourbon
 - JavaScript / jQuery / Google Apps Script
+  - [HTML5 Professional Certification Level.2(Application Development Professional)](https://html5exam.jp/outline/lv2.html) (May 2019)
 - PHP / Smarty
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
