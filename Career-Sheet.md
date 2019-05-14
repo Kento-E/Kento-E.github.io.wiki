@@ -19,6 +19,7 @@
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
 - Java
   - [Fundamental Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/fe.html)(Nov. 2018)
+- SQL
 - Japanese (Native)
 - English
   - TOEIC score 755 (Sept. 2018)
@@ -56,6 +57,8 @@
 - Redmine
 #### Knowledge Sharing
 - Confluence
+#### Database
+- A5:SQL Mk-2
 #### Others
 - AutoHotkey
 - DvorakJ
@@ -63,8 +66,6 @@
 - Data Science
 - Natural Language Processing
 - Machine Learning / Python
-- Database
-- Server-Side Engineering / Laravel / AWS
 
 ## Work Experience
 ### Apr. 2017 - [SMARTVALUE Co., Ltd.](https://www.smartvalue.ad.jp/)
