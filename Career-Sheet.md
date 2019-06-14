@@ -22,7 +22,7 @@
 - SQL
 - Japanese (Native)
 - English
-  - TOEIC score 755 (Sept. 2018)
+  - TOEIC score 785 (May 2019)
   - [EIKEN Grade 2](http://www.eiken.or.jp/eiken/) (July 2011)
 
 ### Other Certifications
