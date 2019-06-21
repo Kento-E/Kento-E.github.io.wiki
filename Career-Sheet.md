@@ -17,8 +17,6 @@
 - PHP / Smarty
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
-- Java
-  - [Fundamental Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/fe.html)(Nov. 2018)
 - SQL
 - Japanese (Native)
 - English
@@ -26,7 +24,8 @@
   - [EIKEN Grade 2](http://www.eiken.or.jp/eiken/) (July 2011)
 
 ### Other Certifications
-- [2nd.Grade Color Coordinatior certified by Color Test institute](https://www.aft.or.jp/feature/)（July 2017）
+- [Applied Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/ap.html) (June 2019)
+- [2nd.Grade Color Coordinatior certified by Color Test institute](https://www.aft.or.jp/feature/) (July 2017）
 
 ### Tools
 #### OS
