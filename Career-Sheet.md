@@ -27,14 +27,16 @@
 - [Applied Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/ap.html) (June 2019)
 - [2nd.Grade Color Coordinatior certified by Color Test institute](https://www.aft.or.jp/feature/) (July 2017）
 
+### Frameworks
+- Apache Cordova
+
 ### Tools
 #### OS
 - Windows
 - Mac
-#### Editor
+#### Editors
 - Vim
 - Visual Studio Code
-- Sublime Text
 #### Version Management
 - Git
   - SourceTree
@@ -68,14 +70,16 @@
 
 ## Work Experience
 ### Apr. 2017 - [SMARTVALUE Co., Ltd.](https://www.smartvalue.ad.jp/)
-**Front-End Engineer**
+#### Front-End Engineer
 - build CMS for municipalities.
   - [See past projects.](https://github.com/Kento-E/Kento-E.github.io/wiki/Portfolio)
   - markup & build Smarty templates.
   - implement front-end movements, functions with Sass, jQuery.
   - manage subcontractors.
-- code Sass for Cordova apps.
 - make a Graph toll of Google Analitics with GAS, Google Charts API.
 - translate [learning movies of computer science](https://youtu.be/g1LC-nbnr34) into Japanese.
-  
+
+#### Application Engineer
+- build Mobile apps by Apache Cordova.
+
 >Forked from [okohs/Curriculum-Vitae-template](https://github.com/okohs/Curriculum-Vitae-template)
