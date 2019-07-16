@@ -1,3 +1,8 @@
+# Mobile Apps
+|Name|Release|
+|-|-|
+|志摩市くらしの情報アプリ[[iOS](https://itunes.apple.com/jp/app/id1466721107?l=ja&ls=1&mt=8)／[Android](https://play.google.com/store/apps/details?id=jp.ad.smartvalue.shimakurashi)]|2019/07/16|
+
 # Site Constructions
 |Name|Release|
 |-|-|
