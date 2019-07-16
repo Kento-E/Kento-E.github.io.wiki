@@ -10,7 +10,6 @@
 - [Clink](https://mridgers.github.io/clink/)
 - [Dual Monitor Taskbar](https://sourceforge.net/projects/dualmonitortb/)
 - [DvolakJ](https://www.vector.co.jp/soft/winnt/util/se513020.html)
-- [Launchy](http://www.launchy.net/download.php)
 - [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/)
   - .tgzを解凍関連ファイルに登録。
 - [ChgKey](https://freelifetech.com/improve-key-control/)
@@ -97,6 +96,14 @@
 - clover.exe
 - Code.exe
 - DvorakJ.exe
-- koala.exe
-- Launchy
 - W10Wheel
+
+# Mac
+
+## SSHキーの登録
+Mac買い替え時は、ssh-agentに秘密鍵を登録する。
+```terminal
+eval `ssh-agent`
+ssh-add ~/.ssh/id_rsa
+```
+[参考サイト](https://qiita.com/virtual_techX/items/5f36bce7808e4f33e879)
