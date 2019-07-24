@@ -11,6 +11,7 @@
 |ディレクトリのパーミッションをすべて775へ|sudo find ./ -type d -exec chmod 775 {} +|
 |ファイルのパーミッションをすべて664へ|sudo find ./ -type f -exec chmod 664 {} +|
 |Thumbs.dbを一括削除|find ./ -name Thumbs.db -exec rm {} \;|
+|サーバのcrontabを閲覧|sudo crontab -u nginx -l|
 
 # ssh鍵の生成方法
 
