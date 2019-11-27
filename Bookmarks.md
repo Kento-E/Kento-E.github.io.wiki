@@ -19,8 +19,8 @@
 - [日本語Webフォントをサブセット化して軽量化する方法](https://heysho.com/webfont/)2018/12/13
 - [ChatWork→Slack連携: ChatWorkの新着通知をSlackに投稿する](http://atskimura.hatenablog.com/entry/2016/07/05/150220) 2019/05/31
 - [【Linux】-bash-4.2$ をなんとかする](https://cha-shu00.hatenablog.com/entry/2017/05/24/212016)2019/11/12
+- [刀でズバッと斬るようなアニメーションをHTML・CSS・JS（jQuery）で実装する方法
+](https://liginc.co.jp/web/html-css/143360)2019/11/27
 # FAQ
 - [googleMapAPiでエラー](https://teratail.com/questions/49455)
 - [Chromeで保存しているパスワードはインポート・エクスポートできる！2018年1月版](http://bashalog.c-brains.jp/18/01/10-141837.php9)2018/12/13
-- [刀でズバッと斬るようなアニメーションをHTML・CSS・JS（jQuery）で実装する方法
-](https://liginc.co.jp/web/html-css/143360)2019/11/27
