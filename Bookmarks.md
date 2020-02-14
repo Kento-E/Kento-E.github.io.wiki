@@ -24,3 +24,4 @@
 # FAQ
 - [googleMapAPiでエラー](https://teratail.com/questions/49455)
 - [Chromeで保存しているパスワードはインポート・エクスポートできる！2018年1月版](http://bashalog.c-brains.jp/18/01/10-141837.php9)2018/12/13
+- [php実行時に発生したエラー内容をブラウザで表示／非表示させる記述方法](http://kawatama.net/web/1439)2020/02/14
