@@ -14,10 +14,10 @@
 - CSS / Sass / Bourbon
 - JavaScript / jQuery / Angular / Google Apps Script
   - [HTML5 Professional Certification Level.2(Application Development Professional)](https://html5exam.jp/outline/lv2.html) (May 2019)
-- PHP / Smarty
+- PHP / Smarty / CakePHP
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
-- DB / SQL
+- DB / PostgreSQL / MySQL
   - [OSS-DB Silver](https://oss-db.jp/outline/silver) (Feb. 2020)
 - Python / Scrapy
 - Japanese (Native)
@@ -39,6 +39,9 @@
 #### Editors
 - Vim
 - Visual Studio Code
+#### Consoles
+- Xcode
+- Firebase
 #### Version Management
 - Git
   - SourceTree
@@ -72,7 +75,7 @@
 - Machine Learning
 
 ## Work Experience
-### Apr. 2017 - [SMARTVALUE Co., Ltd.](https://www.smartvalue.ad.jp/)
+### Apr. 2017 - [SMARTVALUE Co. Ltd.](https://www.smartvalue.ad.jp/)
 #### Front-End Engineer
 - build CMS for municipalities.
   - [See past projects.](https://github.com/Kento-E/Kento-E.github.io/wiki/Portfolio)
@@ -84,5 +87,6 @@
 
 #### Application Engineer
 - build Mobile apps by Apache Cordova.
+- make Slack bot tools.
 
 >Forked from [okohs/Curriculum-Vitae-template](https://github.com/okohs/Curriculum-Vitae-template)
