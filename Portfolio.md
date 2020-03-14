@@ -1,6 +1,7 @@
 # Mobile Apps
 |Name|Release|
 |-|-|
+|さかい子育て応援アプリ[[iOS](https://apps.apple.com/jp/app/%E3%81%95%E3%81%8B%E3%81%84%E5%AD%90%E8%82%B2%E3%81%A6%E5%BF%9C%E6%8F%B4%E3%82%A2%E3%83%97%E3%83%AA/id1174125704)／[Android](https://play.google.com/store/apps/details?id=jp.ad.smartvalue.sakaikosodate&hl=ja)]|2020/01/09|
 |志摩市くらしの情報アプリ[[iOS](https://itunes.apple.com/jp/app/id1466721107?l=ja&ls=1&mt=8)／[Android](https://play.google.com/store/apps/details?id=jp.ad.smartvalue.shimakurashi)]|2019/07/16|
 
 # Site Constructions
