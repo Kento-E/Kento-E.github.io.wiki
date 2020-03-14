@@ -20,6 +20,7 @@
 - DB / PostgreSQL / MySQL
   - [OSS-DB Silver](https://oss-db.jp/outline/silver) (Feb. 2020)
 - Python / Scrapy
+- Shell scripts / cron / UNIX command
 - Japanese (Native)
 - English
   - TOEIC score 875 (Dec. 2019)
@@ -36,6 +37,7 @@
 #### OS
 - Windows
 - Mac
+- CentOS
 #### Editors
 - Vim
 - Visual Studio Code
@@ -87,10 +89,13 @@
 #### Application Engineer
 - build Mobile apps by Apache Cordova.
   - Angular / Firebase Cloud Messaging
+- operate, maintain & tune Application DB.
+  - PostgreSQL / MySQL
 - make Slack bot tools.
 
 #### Manager
 - manage engineers in subcontractors & subsidiary.
+- write develop documents in Confluence.
 
 #### Translator
 - translate [learning movies of computer science](https://youtu.be/g1LC-nbnr34) into Japanese.
