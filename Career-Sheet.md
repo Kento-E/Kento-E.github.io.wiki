@@ -12,15 +12,17 @@
 - HTML5
   - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
 - CSS / Sass / Bourbon
-- JavaScript / jQuery / Google Apps Script
+- JavaScript / jQuery / Angular / Google Apps Script
   - [HTML5 Professional Certification Level.2(Application Development Professional)](https://html5exam.jp/outline/lv2.html) (May 2019)
 - PHP / Smarty
 - Google Analytics
   - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
-- SQL
+- DB / SQL
+  - [OSS-DB Silver](https://oss-db.jp/outline/silver) (Feb. 2020)
+- Python / Scrapy
 - Japanese (Native)
 - English
-  - TOEIC score 795 (July 2019)
+  - TOEIC score 875 (Dec. 2019)
   - [EIKEN Grade 2](http://www.eiken.or.jp/eiken/) (July 2011)
 
 ### Other Certifications
@@ -44,6 +46,7 @@
 #### Emulator
 - Tera Term
 - Terminal
+- Powershell
 #### FTP
 - FileZilla
 #### Communication
@@ -66,7 +69,7 @@
 ## Interested in
 - Data Science
 - Natural Language Processing
-- Machine Learning / Python
+- Machine Learning
 
 ## Work Experience
 ### Apr. 2017 - [SMARTVALUE Co., Ltd.](https://www.smartvalue.ad.jp/)
