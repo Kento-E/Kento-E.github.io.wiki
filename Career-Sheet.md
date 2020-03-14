@@ -81,12 +81,20 @@
   - [See past projects.](https://github.com/Kento-E/Kento-E.github.io/wiki/Portfolio)
   - markup & build Smarty templates.
   - implement front-end movements, functions with Sass, jQuery.
-  - manage subcontractors.
+
 - make a Graph toll of Google Analitics with GAS, Google Charts API.
-- translate [learning movies of computer science](https://youtu.be/g1LC-nbnr34) into Japanese.
 
 #### Application Engineer
 - build Mobile apps by Apache Cordova.
+  - Angular / Firebase Cloud Messaging
 - make Slack bot tools.
+
+#### Manager
+- manage engineers in subcontractors & subsidiary.
+
+#### Translator
+- translate [learning movies of computer science](https://youtu.be/g1LC-nbnr34) into Japanese.
+- write e-mails in English.
+- write English sentences to App Store Application reviewers.
 
 >Forked from [okohs/Curriculum-Vitae-template](https://github.com/okohs/Curriculum-Vitae-template)
