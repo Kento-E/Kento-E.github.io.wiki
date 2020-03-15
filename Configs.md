@@ -8,7 +8,7 @@
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
 - [Clink](https://mridgers.github.io/clink/)
-- [Dual Monitor Taskbar](https://sourceforge.net/projects/dualmonitortb/)
+- ~[Dual Monitor Taskbar](https://sourceforge.net/projects/dualmonitortb/)~
 - [DvolakJ](https://www.vector.co.jp/soft/winnt/util/se513020.html)
 - [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/)
   - .tgzを解凍関連ファイルに登録。
@@ -17,7 +17,7 @@
 - [Google日本語入力](https://www.google.co.jp/ime/)
   - [Google日本語入力で英数字記号をデフォルトで半角化](https://anote.work/2966)
 - [Chocolatey](https://chocolatey.org/)
-- [W10Wheel](https://freesoft-100.com/review/w10wheel.html)
+- ~[W10Wheel](https://freesoft-100.com/review/w10wheel.html)~
 
 # Google Chrome
 
@@ -92,8 +92,8 @@
 # Start Ups (Shortcuts)
 - AutoHotkey.ahk
 - chrome.exe
-- Clibor
+- ~Clibor~
 - clover.exe
 - Code.exe
 - DvorakJ.exe
-- W10Wheel
+- ~W10Wheel~
