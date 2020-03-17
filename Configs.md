@@ -12,8 +12,8 @@
 - [DvolakJ](https://www.vector.co.jp/soft/winnt/util/se513020.html)
 - [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/)
   - .tgzを解凍関連ファイルに登録。
-- [ChgKey](https://freelifetech.com/improve-key-control/)
-  - Caps Lock→Ctrl左
+- ~[ChgKey](https://freelifetech.com/improve-key-control/)~
+  - ~Caps Lock→Ctrl左~
 - [Google日本語入力](https://www.google.co.jp/ime/)
   - [Google日本語入力で英数字記号をデフォルトで半角化](https://anote.work/2966)
 - [Chocolatey](https://chocolatey.org/)
