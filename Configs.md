@@ -1,9 +1,17 @@
 # Windows
 - [【Windows】マウスを振ると他のウィンドウが消える機能をオフにする](https://www.teradas.net/archives/20665/)
+
 ## Control Panel
 - `コントロール パネル\デスクトップのカスタマイズ\個人設定\ウィンドウの色とデザイン`で「透明感を有効にする」をオフに。
 - `コントロール パネル\すべてのコントロール パネル項目\コンピューターの簡単操作センター\コンピューターを見やすくします`で「必要のないアニメーションは無効にします」と「背景のイメージを削除します」をオンに。
 - [視覚効果の変更](https://blog.mikisoft.jp/slow-windowspc-speedup/)
+
+## Microsoft Remote Desktop
+
+### JISキーボードがUSキーボードとして認識されたら
+
+1. Win + R で `regedit`を起動する。
+1. `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layouts\00000411` を `KBDJPN.DLL` から `kbd106.dll` に書き換えて、Windowsを再起動する。
 
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
