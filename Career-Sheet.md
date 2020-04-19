@@ -38,6 +38,7 @@
 - [Applied Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/ap.html) (June 2019) 
 - [HTML5 Professional Certification Level.2(Application Development Professional)](https://html5exam.jp/outline/lv2.html) (May 2019)
 - [OSS-DB Silver](https://oss-db.jp/outline/silver) (Feb. 2020)
+- [Python 3 Basic Grammar Certification](https://www.pythonic-exam.com/exam/basic)（Apr. 2020）
 - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
 - [Google Analytics Individual Qualification](https://support.google.com/partners/answer/6089738) (Sept. 2018)
 - TOEIC score 875 (Dec. 2019)
