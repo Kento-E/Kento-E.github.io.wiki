@@ -37,6 +37,7 @@
 ### Certifications
 - [Applied Information Technology Engineer Examination](https://www.jitec.ipa.go.jp/1_11seido/ap.html) (June 2019) 
 - [HTML5 Professional Certification Level.2(Application Development Professional)](https://html5exam.jp/outline/lv2.html) (May 2019)
+- [Japan Statistical Society Certificate Grage 2](https://www.toukei-kentei.jp/about/grade2/)(May 2020)
 - [OSS-DB Silver](https://oss-db.jp/outline/silver) (Feb. 2020)
 - [Python 3 Basic Grammar Certification](https://www.pythonic-exam.com/exam/basic)（Apr. 2020）
 - [2nd grade Certified Skilled Worker of Web Design](http://www.webdesign.gr.jp/) (Dec. 2016)
