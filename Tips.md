@@ -13,9 +13,25 @@
 |Thumbs.dbを一括削除|find ./ -name Thumbs.db -exec rm {} \;|
 |サーバのcrontabを閲覧|sudo crontab -u nginx -l|
 
-# ssh鍵の生成方法
+# ssh鍵
+
+## Windows
+
+### ssh鍵の生成方法
 
 TeraTermの[設定]>[ssh鍵生成]>[鍵の種類]はRSA>[生成]>[公開鍵の保存]&[秘密鍵の保存]
+
+## Mac
+
+### 秘密鍵をキーチェーンに登録
+
+```
+ssh-add -K ~/.ssh/id_rsa
+```
+
+#### 参考記事
+
+[Mac版のSourceTreeでプル/プッシュするときに「Permission denied」と言われる場合の対処方法](https://www.icoro.com/2019060710275)
 
 # ソートのやり方
 - 範囲を選択して「データ＞範囲を並び替え」
