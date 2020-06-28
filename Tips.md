@@ -31,7 +31,8 @@ ssh-add -K ~/.ssh/id_rsa
 
 #### 参考記事
 
-[Mac版のSourceTreeでプル/プッシュするときに「Permission denied」と言われる場合の対処方法](https://www.icoro.com/2019060710275)
+- [Mac版のSourceTreeでプル/プッシュするときに「Permission denied」と言われる場合の対処方法](https://www.icoro.com/2019060710275)
+- [macOS Sierra にしたら SSH の度にパスフレーズを求められる問題の解決方法](https://www.d-wood.com/blog/2016/12/21_8704.html)
 
 # ソートのやり方
 - 範囲を選択して「データ＞範囲を並び替え」
