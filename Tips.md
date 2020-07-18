@@ -45,13 +45,23 @@ ssh-add -K ~/.ssh/id_rsa
 - ren *.PNG *.png
 - ren *.JPG *.jpg
 
-# [Git Commit Message Rules](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
+# Git
+## [Git Commit Message Rules](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
 |メッセージ|意味|イメージ|
 |-|-|-|
 |fix|バグ修正|×→○|
 |add|新規（ファイル）機能追加|0→1|
 |update|機能修正（バグではない）|A→B|
 |remove|削除（ファイル）|1→0|
+
+## Git Error
+
+### [fatal: refusing to merge unrelated histories](https://nakka-k.hatenablog.com/entry/2019/08/16/112120)
+
+下記を実行する。
+```
+git merge --allow-unrelated-histories origin/master
+```
 
 # Google Spreadsheet
 
