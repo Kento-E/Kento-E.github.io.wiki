@@ -13,7 +13,7 @@
 |Thumbs.dbを一括削除|`find ./ -name Thumbs.db -exec rm {} \;`|
 |サーバのcrontabを閲覧|`sudo crontab -u nginx -l`|
 |特定のURLをChromeシークレットモードで開く|`"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" -incognifo http://192.168.11.11/`|
-|毎平日17:30にshファイルを実行|`schtask /create /tn "MyTask" /tr c:\Users\USER_NAME\daily.sh /sc weekly /d mon,tue,wed,thu,fri /st 17:30`|
+|毎平日17:30にshファイルを実行|`schtasks /create /tn "MyTask" /tr c:\Users\USER_NAME\daily.sh /sc weekly /d mon,tue,wed,thu,fri /st 17:30`|
 
 # ssh鍵
 
