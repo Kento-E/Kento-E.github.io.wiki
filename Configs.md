@@ -6,6 +6,13 @@
 - `コントロール パネル\すべてのコントロール パネル項目\コンピューターの簡単操作センター\コンピューターを見やすくします`で「必要のないアニメーションは無効にします」と「背景のイメージを削除します」をオンに。
 - [視覚効果の変更](https://blog.mikisoft.jp/slow-windowspc-speedup/)
 
+## Microsoft IME
+
+[Windowsの変換・無変換キーでIMEの有効無効をMac風に操作する](https://www.karakaram.com/mac-ime/)
+1. 無変換：IMEオフ
+1. 変換：IMEオン
+1. Shift + 変換：再変換
+
 ## Microsoft Remote Desktop
 
 ### JISキーボードがUSキーボードとして認識されたら
