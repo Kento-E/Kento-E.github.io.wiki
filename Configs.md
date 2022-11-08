@@ -13,6 +13,8 @@
 1. 変換：IMEオン
 1. Shift + 変換：再変換
 
+[「CapsLock」キーを「Ctrl」キーへ変更（レジストリ）](https://developlife.jp/capsctrl/)
+
 ## Microsoft Remote Desktop
 
 ### JISキーボードがUSキーボードとして認識されたら
