@@ -6,35 +6,22 @@
 - `コントロール パネル\すべてのコントロール パネル項目\コンピューターの簡単操作センター\コンピューターを見やすくします`で「必要のないアニメーションは無効にします」と「背景のイメージを削除します」をオンに。
 - [視覚効果の変更](https://blog.mikisoft.jp/slow-windowspc-speedup/)
 
-## Microsoft IME
-
-[Windowsの変換・無変換キーでIMEの有効無効をMac風に操作する](https://www.karakaram.com/mac-ime/)
-1. 無変換：IMEオフ
-1. 変換：IMEオン
-1. Shift + 変換：再変換
-
-[「CapsLock」キーを「Ctrl」キーへ変更（レジストリ）](https://developlife.jp/capsctrl/)
-
 ## Microsoft Remote Desktop
 
 ### JISキーボードがUSキーボードとして認識されたら
 
-1. Win + R で `regedit`を起動する。
-1. `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layouts\00000411` を `KBDJPN.DLL` から `kbd106.dll` に書き換えて、Windowsを再起動する。
+レジストリエディタで `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layouts\00000411` を `KBDJPN.DLL` から `kbd106.dll` に書き換える。  
+編集後はWindowsを再起動する。
 
 # Installed Softs
 - [AutoHotkey](https://autohotkey.com/)
 - [Clink](https://mridgers.github.io/clink/)
-- ~[Dual Monitor Taskbar](https://sourceforge.net/projects/dualmonitortb/)~
 - [DvolakJ](https://www.vector.co.jp/soft/winnt/util/se513020.html)
 - [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/)
   - .tgzを解凍関連ファイルに登録。
-- ~[ChgKey](https://freelifetech.com/improve-key-control/)~
-  - ~Caps Lock→Ctrl左~
 - [Google日本語入力](https://www.google.co.jp/ime/)
   - [Google日本語入力で英数字記号をデフォルトで半角化](https://anote.work/2966)
 - [Chocolatey](https://chocolatey.org/)
-- ~[W10Wheel](https://freesoft-100.com/review/w10wheel.html)~
 
 # Google Chrome
 
@@ -63,6 +50,7 @@
 - [VisBug](https://chrome.google.com/webstore/detail/visbug/cdockenadnadldjbbgcallicgledbeoc)
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
 - [テキストエンコーディング](https://chrome.google.com/webstore/detail/set-character-encoding/bpojelgakakmcfmjfilgdlmhefphglae)
+- [Talend API Tester](https://chromewebstore.google.com/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm?hl=ja&pli=1)
 
 ## Chrome Developer Tool
 
@@ -108,9 +96,5 @@
 
 # Start Ups (Shortcuts)
 - AutoHotkey.ahk
-- chrome.exe
-- ~Clibor~
-- clover.exe
 - Code.exe
 - DvorakJ.exe
-- ~W10Wheel~
